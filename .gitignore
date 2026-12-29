@@ -1,0 +1,16 @@
+# Virtual environment & Python bytecode
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated large datasets & trained binary artifacts (reproducible via `python run_pipeline.py`)
+data/raw/*.ndjson
+data/raw/*.csv
+data/processed/*.parquet
+data/stream/*.ndjson
+models/*.joblib
+models/model_benchmark.json
+
+# macOS metadata
+.DS_Store
