@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 765" width="1360" height="765" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1360" height="765" fill="#f8fafc" />
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1360" height="86" fill="#0f172a" />
+  <rect x="36" y="22" width="38" height="38" rx="6" fill="#1d4ed8" />
+  <text x="55" y="47" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">IQ</text>
+  <text x="90" y="40" fill="#ffffff" font-size="20" font-weight="700">Big Data Medallion Lakehouse &amp; Columnar Parquet Benchmark</text>
+  <text x="90" y="63" fill="#94a3b8" font-size="13">Empirical results across 255,000 raw clickstream events and 10,000 customer profiles processed with DuckDB SQL</text>
+  <rect x="1116" y="26" width="208" height="32" rx="16" fill="#1e293b" />
+  <text x="1220" y="47" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">CommerceIQ Engineering</text>
+
+  <!-- KPI Strip (4 Cards) -->
+  <!-- KPI 1 -->
+  <rect x="36" y="108" width="306" height="96" rx="8" fill="#ffffff" />
+  <line x1="36" y1="108" x2="342" y2="108" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="36" y1="204" x2="342" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="36" y1="108" x2="36" y2="204" stroke="#1d4ed8" stroke-width="4" />
+  <line x1="342" y1="108" x2="342" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="56" y="134" fill="#64748b" font-size="12" font-weight="700">VERIFIED WAREHOUSE ROWS</text>
+  <text x="56" y="168" fill="#0f172a" font-size="28" font-weight="700">247,638</text>
+  <text x="56" y="190" fill="#047857" font-size="12" font-weight="600">Cleaned from 255,000 raw JSON logs</text>
+
+  <!-- KPI 2 -->
+  <rect x="363" y="108" width="306" height="96" rx="8" fill="#ffffff" />
+  <line x1="363" y1="108" x2="669" y2="108" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="363" y1="204" x2="669" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="363" y1="108" x2="363" y2="204" stroke="#047857" stroke-width="4" />
+  <line x1="669" y1="108" x2="669" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="383" y="134" fill="#64748b" font-size="12" font-weight="700">PARQUET STORAGE REDUCTION</text>
+  <text x="383" y="168" fill="#0f172a" font-size="28" font-weight="700">15.1x Smaller</text>
+  <text x="383" y="190" fill="#047857" font-size="12" font-weight="600">49.92 MB NDJSON -&gt; 3.31 MB ZSTD</text>
+
+  <!-- KPI 3 -->
+  <rect x="690" y="108" width="306" height="96" rx="8" fill="#ffffff" />
+  <line x1="690" y1="108" x2="996" y2="108" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="690" y1="204" x2="996" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="690" y1="108" x2="690" y2="204" stroke="#8c4fff" stroke-width="4" />
+  <line x1="996" y1="108" x2="996" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="710" y="134" fill="#64748b" font-size="12" font-weight="700">ANALYTICAL SQL ACCELERATION</text>
+  <text x="710" y="168" fill="#0f172a" font-size="28" font-weight="700">15.8x Faster</text>
+  <text x="710" y="190" fill="#6b21a8" font-size="12" font-weight="600">37.8 ms raw JSON -&gt; 2.4 ms Parquet</text>
+
+  <!-- KPI 4 -->
+  <rect x="1017" y="108" width="307" height="96" rx="8" fill="#ffffff" />
+  <line x1="1017" y1="108" x2="1324" y2="108" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1017" y1="204" x2="1324" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1017" y1="108" x2="1017" y2="204" stroke="#d97706" stroke-width="4" />
+  <line x1="1324" y1="108" x2="1324" y2="204" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="1037" y="134" fill="#64748b" font-size="12" font-weight="700">ANALYZED GROSS REVENUE</text>
+  <text x="1037" y="168" fill="#0f172a" font-size="28" font-weight="700">$24.39M</text>
+  <text x="1037" y="190" fill="#b45309" font-size="12" font-weight="600">71,746 orders · $339.99 Avg Order</text>
+
+  <!-- ==================== LEFT PANEL: MEDALLION DATA HYGIENE FUNNEL ==================== -->
+  <rect x="36" y="226" width="612" height="486" rx="8" fill="#ffffff" />
+  <line x1="36" y1="226" x2="648" y2="226" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="648" y1="226" x2="648" y2="712" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="648" y1="712" x2="36" y2="712" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="36" y1="712" x2="36" y2="226" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="60" y="260" fill="#0f172a" font-size="16" font-weight="700">1. Medallion Data Quality &amp; Feature Pipeline (Bronze -&gt; Gold)</text>
+  <text x="60" y="280" fill="#64748b" font-size="12">Why raw event streams must be audited and cleaned before training AI models</text>
+  <line x1="60" y1="296" x2="624" y2="296" stroke="#e2e8f0" stroke-width="1.2" />
+
+  <!-- Stage Box A: Bronze -->
+  <rect x="60" y="316" width="564" height="82" rx="6" fill="#fff7ed" />
+  <line x1="60" y1="316" x2="60" y2="398" stroke="#d97706" stroke-width="5" />
+  <text x="82" y="342" fill="#9a3412" font-size="13" font-weight="700">BRONZE LAYER · Raw Multi-Source Ingestion</text>
+  <text x="82" y="364" fill="#334155" font-size="13">255,000 clickstream NDJSON events (49.92 MB) + 10,000 customer CSV rows</text>
+  <text x="82" y="384" fill="#64748b" font-size="12">Contains at-least-once network duplicates, null browser crashes &amp; clock glitches</text>
+
+  <!-- Arrow Down -->
+  <line x1="342" y1="402" x2="342" y2="424" stroke="#475569" stroke-width="2.2" />
+  <polygon points="342,428 337,419 347,419" fill="#475569" />
+
+  <!-- Stage Box B: Silver -->
+  <rect x="60" y="432" width="564" height="106" rx="6" fill="#eff6ff" />
+  <line x1="60" y1="432" x2="60" y2="538" stroke="#1d4ed8" stroke-width="5" />
+  <text x="82" y="458" fill="#1e40af" font-size="13" font-weight="700">SILVER LAYER · Automated DuckDB SQL Hygiene Gates</text>
+  <text x="82" y="482" fill="#334155" font-size="13">• Removed 5,000 duplicate retry events via ROW_NUMBER() window partition</text>
+  <text x="82" y="502" fill="#334155" font-size="13">• Filtered 2,412 corrupted negative durations (&lt; 0 sec sensor anomalies)</text>
+  <text x="82" y="522" fill="#334155" font-size="13">• Imputed 7,678 missing (NULL) durations using robust population median</text>
+
+  <!-- Arrow Down -->
+  <line x1="342" y1="542" x2="342" y2="564" stroke="#475569" stroke-width="2.2" />
+  <polygon points="342,568 337,559 347,559" fill="#475569" />
+
+  <!-- Stage Box C: Gold -->
+  <rect x="60" y="572" width="564" height="114" rx="6" fill="#ecfdf5" />
+  <line x1="60" y1="572" x2="60" y2="686" stroke="#047857" stroke-width="5" />
+  <text x="82" y="598" fill="#065f46" font-size="13" font-weight="700">GOLD LAYER · Engineered ML Feature Store (ZSTD Parquet)</text>
+  <text x="82" y="622" fill="#334155" font-size="13">• 247,638 verified sessions joined with customer loyalty &amp; regional profiles</text>
+  <text x="82" y="642" fill="#334155" font-size="13">• Derived behavioral signals: sec_per_page, avg_item_price, user_total_sessions</text>
+  <text x="82" y="664" fill="#047857" font-size="12" font-weight="700">Result: 3.31 MB columnar table · 93.4% lower cloud scan cost · ML-ready</text>
+
+  <!-- ==================== RIGHT TOP: ROW VS COLUMNAR BENCHMARK ==================== -->
+  <rect x="672" y="226" width="652" height="202" rx="8" fill="#ffffff" />
+  <line x1="672" y1="226" x2="1324" y2="226" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1324" y1="226" x2="1324" y2="428" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1324" y1="428" x2="672" y2="428" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="672" y1="428" x2="672" y2="226" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="696" y="260" fill="#0f172a" font-size="16" font-weight="700">2. Row-Based JSON vs. Columnar Parquet Benchmark</text>
+  <text x="696" y="280" fill="#64748b" font-size="12">Why modern S3 Lakehouses store analytics data in Parquet/Iceberg instead of CSV or JSON</text>
+
+  <!-- Bar Group 1: Storage -->
+  <text x="696" y="316" fill="#334155" font-size="12" font-weight="700">Disk Footprint</text>
+  <rect x="816" y="302" width="335" height="20" rx="4" fill="#cbd5e1" />
+  <text x="1162" y="317" fill="#475569" font-size="12" font-weight="600">49.92 MB (NDJSON)</text>
+
+  <rect x="816" y="328" width="24" height="20" rx="4" fill="#047857" />
+  <text x="850" y="343" fill="#047857" font-size="12" font-weight="700">3.31 MB (ZSTD Parquet — 15.1x smaller)</text>
+
+  <!-- Bar Group 2: Speed -->
+  <text x="696" y="382" fill="#334155" font-size="12" font-weight="700">SQL Aggregation</text>
+  <rect x="816" y="368" width="318" height="20" rx="4" fill="#cbd5e1" />
+  <text x="1145" y="383" fill="#475569" font-size="12" font-weight="600">37.8 ms (NDJSON)</text>
+
+  <rect x="816" y="394" width="22" height="20" rx="4" fill="#1d4ed8" />
+  <text x="848" y="409" fill="#1d4ed8" font-size="12" font-weight="700">2.4 ms (Parquet Scan — 15.8x faster)</text>
+
+  <!-- ==================== RIGHT BOTTOM: BASKET DEPTH CONVERSION ==================== -->
+  <rect x="672" y="446" width="652" height="266" rx="8" fill="#ffffff" />
+  <line x1="672" y1="446" x2="1324" y2="446" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1324" y1="446" x2="1324" y2="712" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="1324" y1="712" x2="672" y2="712" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="672" y1="712" x2="672" y2="446" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="696" y="478" fill="#0f172a" font-size="16" font-weight="700">3. Purchase Conversion Rate by Basket Depth (247,638 Sessions)</text>
+  <text x="696" y="496" fill="#64748b" font-size="12">Primary behavioral signal discovered in the Gold warehouse (0 items = 0% conversion cutoff)</text>
+  <line x1="730" y1="660.0" x2="1295" y2="660.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="720" y="664.0" text-anchor="end" fill="#64748b" font-size="11">0%</text>
+  <line x1="730" y1="625.2" x2="1295" y2="625.2" stroke="#e2e8f0" stroke-width="1" />
+  <text x="720" y="629.2" text-anchor="end" fill="#64748b" font-size="11">25%</text>
+  <line x1="730" y1="590.4" x2="1295" y2="590.4" stroke="#e2e8f0" stroke-width="1" />
+  <text x="720" y="594.4" text-anchor="end" fill="#64748b" font-size="11">50%</text>
+  <line x1="730" y1="555.7" x2="1295" y2="555.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="720" y="559.7" text-anchor="end" fill="#64748b" font-size="11">75%</text>
+  <rect x="744.1" y="657.0" width="34.0" height="3.0" rx="3" fill="#94a3b8" />
+  <text x="761.1" y="651.0" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">0%</text>
+  <text x="761.1" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">0 itm</text>
+  <rect x="806.3" y="623.8" width="34.0" height="36.2" rx="3" fill="#1d4ed8" />
+  <text x="823.3" y="617.8" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">26%</text>
+  <text x="823.3" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">1 itm</text>
+  <rect x="868.6" y="613.5" width="34.0" height="46.5" rx="3" fill="#1d4ed8" />
+  <text x="885.6" y="607.5" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">33%</text>
+  <text x="885.6" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">2 itm</text>
+  <rect x="930.8" y="601.4" width="34.0" height="58.6" rx="3" fill="#1d4ed8" />
+  <text x="947.8" y="595.4" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">42%</text>
+  <text x="947.8" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">3 itm</text>
+  <rect x="993.0" y="588.3" width="34.0" height="71.7" rx="3" fill="#1d4ed8" />
+  <text x="1010.0" y="582.3" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">52%</text>
+  <text x="1010.0" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">4 itm</text>
+  <rect x="1055.2" y="575.4" width="34.0" height="84.6" rx="3" fill="#1d4ed8" />
+  <text x="1072.2" y="569.4" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">61%</text>
+  <text x="1072.2" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">5 itm</text>
+  <rect x="1117.4" y="564.3" width="34.0" height="95.7" rx="3" fill="#1d4ed8" />
+  <text x="1134.4" y="558.3" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">69%</text>
+  <text x="1134.4" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">6 itm</text>
+  <rect x="1179.7" y="553.3" width="34.0" height="106.7" rx="3" fill="#1d4ed8" />
+  <text x="1196.7" y="547.3" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">77%</text>
+  <text x="1196.7" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">7 itm</text>
+  <rect x="1241.9" y="545.5" width="34.0" height="114.5" rx="3" fill="#1d4ed8" />
+  <text x="1258.9" y="539.5" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">82%</text>
+  <text x="1258.9" y="680" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">8 itm</text>
+
+  <!-- Footer -->
+  <text x="36" y="744" fill="#64748b" font-size="12">github.com/MuyleangIng/commerceiq-bigdata-ai · Open-Source Big Data, Streaming &amp; Margin-Aware AI Reference Suite</text>
+</svg>
